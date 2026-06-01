@@ -1,8 +1,18 @@
 {
   "version": 2,
-  "dgSpecHash": "HJUixwmFmZ4=",
+  "dgSpecHash": "mIODeJxQgRU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\timmy\\Desktop\\contd\\contd.csproj",
+  "projectFilePath": "c:\\Users\\timmy\\Desktop\\contd\\TimSharp.csproj",
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file c:\\Users\\timmy\\Desktop\\contd\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
+      "projectPath": "c:\\Users\\timmy\\Desktop\\contd\\TimSharp.csproj",
+      "warningLevel": 1,
+      "filePath": "c:\\Users\\timmy\\Desktop\\contd\\TimSharp.csproj",
+      "targetGraphs": []
+    }
+  ]
 }

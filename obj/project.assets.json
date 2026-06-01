@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\timmy\\Desktop\\contd\\contd.csproj",
-      "projectName": "contd",
-      "projectPath": "C:\\Users\\timmy\\Desktop\\contd\\contd.csproj",
+      "projectUniqueName": "c:\\Users\\timmy\\Desktop\\contd\\TimSharp.csproj",
+      "projectName": "TimSharp",
+      "projectPath": "c:\\Users\\timmy\\Desktop\\contd\\TimSharp.csproj",
       "packagesPath": "C:\\Users\\timmy\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\timmy\\Desktop\\contd\\obj\\",
+      "outputPath": "c:\\Users\\timmy\\Desktop\\contd\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\timmy\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -344,5 +344,13 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file c:\\Users\\timmy\\Desktop\\contd\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0."
+    }
+  ]
 }
