@@ -1,0 +1,14 @@
+C:\Users\timmy\Desktop\contd\bin\Debug\net10.0\contd.exe
+C:\Users\timmy\Desktop\contd\bin\Debug\net10.0\contd.deps.json
+C:\Users\timmy\Desktop\contd\bin\Debug\net10.0\contd.runtimeconfig.json
+C:\Users\timmy\Desktop\contd\bin\Debug\net10.0\contd.dll
+C:\Users\timmy\Desktop\contd\bin\Debug\net10.0\contd.pdb
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.AssemblyInfoInputs.cache
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.AssemblyInfo.cs
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.csproj.CoreCompileInputs.cache
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.dll
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\refint\contd.dll
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.pdb
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\contd.genruntimeconfig.cache
+C:\Users\timmy\Desktop\contd\obj\Debug\net10.0\ref\contd.dll
